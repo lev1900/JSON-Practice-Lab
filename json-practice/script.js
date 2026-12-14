@@ -11,15 +11,13 @@ console.log("favoriteFoods:"+profile.favoriteFoods.length);
 profileRequest.send();
 
 
-
 let playlistRequest=  new XMLHttpRequest();
-playlistRequest.open("GET", "profile.json");
+playlistRequest.open("GET", "playlist.json");
 playlistRequest.onload=function(){
 let playlist=JSON.parse(playlistRequest.responseText);
-console.log("Name:"+profile.name);
-console.log("Song #1:"+playlist.song[0]);
-console.log("isSenior:"+profile.isSenior);
-console.log("favoriteFoods:"+profile.favoriteFoods[1]);
-console.log("favoriteFoods:"+profile.favoriteFoods.length);
+console.log("Total Songs:"+playlist.length);
+console.log("Song #1:"+playlist[0].title);
+console.log("Song #3:"+playlist[2].artist);
+console.log("Song #1:"+playlist[0].title);
 }
 playlistRequest.send();
