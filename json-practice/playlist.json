@@ -1,0 +1,22 @@
+
+[
+    {
+        "title":"Mr.Incorrect", 
+        "artist":"Malcolm Todd",
+        "minutes":2.51,
+        "explicit":true
+    },
+    
+    {
+        "title":"Bulletproof Heart", 
+        "artist":"My Chemical Romance",
+        "minutes":4.57,
+        "explicit":false
+    },
+    {
+        "title":"Hell Above", 
+        "artist":"Pierce The Veil",
+        "minutes":3.44,
+        "explicit":false
+    }
+]
