@@ -13,11 +13,16 @@
         "minutes":4.57,
         "explicit":false
     },
-    
     {
         "title":"Hell Above", 
         "artist":"Pierce The Veil",
         "minutes":3.44,
+        "explicit":false
+    },
+    {
+        "title":"Somebody Else", 
+        "artist":"Luna Day",
+        "minutes":2.37,
         "explicit":false
     }
 ]

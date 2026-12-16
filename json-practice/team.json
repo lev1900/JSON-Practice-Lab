@@ -1,0 +1,11 @@
+{
+    "teamName":"SouthPark",
+     "sport": "Soccer", 
+     "coach":{"name":"Tod", "yearsCoaching":10},
+     "players":[
+        {"name":"Kyle", "number":3, "position":"Left Winger"},
+        {"name":"Stan", "number":0, "position":"Goalkeeper"},
+        {"name":"Kenny", "number":19, "position":"Center Forward"},
+        {"name":"Butters", "number":9, "position":"Center Back"}
+     ]
+}
