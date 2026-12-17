@@ -49,6 +49,3 @@ console.log(menu.items[0].price +menu.items[2].price);
 
 }
 menuRequest.send();
-
-//;;oliut658ty7yytgvfbtgh
-console.log("Hi");
